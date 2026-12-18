@@ -205,6 +205,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [CoinMarketCap](https://coinmarketcap.com/api/) — Crypto market data and rankings.
 - [Blockworks API (formerly Messari)](https://docs.blockworks.com/) — Crypto asset data, metrics and research. messari.io now redirects to Blockworks; the legacy Messari API is in maintenance mode and new data ships only on the Blockworks API.
 - [Glassnode](https://glassnode.com/) — On-chain market intelligence.
+- [Bitpont](https://www.bitpont.com/developers/markets/) — Free, rate-limited Pendle market data by network, including expiry, implied and underlying APY, and liquidity in USD. No API key required for these reads.
 
 ---
 
